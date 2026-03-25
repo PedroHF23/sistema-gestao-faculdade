@@ -1,0 +1,87 @@
+{
+    "usuarios": [
+        {
+            "nome": "Pedro Souza",
+            "email": "pedro@gmail.com",
+            "senha": "Pedrophlv",
+            "tipo": "aluno"
+        },
+        {
+            "nome": "Bruno Souza",
+            "email": "Bruno@gmail.com",
+            "senha": "Bruno10",
+            "tipo": "aluno"
+        },
+        {
+            "nome": "Danilo Salgado",
+            "email": "danilo@gmail.com",
+            "senha": "Dan10",
+            "tipo": "professor"
+        },
+        {
+            "nome": "Luiz",
+            "email": "luiz@gmail.com",
+            "senha": "Luiz10",
+            "tipo": "aluno"
+        },
+        {
+            "nome": "gabriel",
+            "email": "gabriel@gmail.com",
+            "senha": "Ga",
+            "tipo": "aluno",
+            "ra": "1231213"
+        },
+        {
+            "nome": "lucas",
+            "email": "lulu@gmail.com",
+            "senha": "Lulu1",
+            "tipo": "aluno",
+            "ra": "1231213"
+        },
+        {
+            "nome": "patricia",
+            "email": "pati@gmail.com",
+            "senha": "8571423f500e2f7bfcbce4acf71398bebc64df5c0f53feea906bf1db31532524",
+            "tipo": "professor",
+            "ra": null
+        }
+    ],
+    "alunos": [
+        {
+            "nome": "Pedro Souza",
+            "ra": "1231212",
+            "turma": null,
+            "notas": {
+                "1": 9.0,
+                "2": 10.0,
+                "3": 7.0
+            }
+        }
+    ],
+    "turmas": [],
+    "atividades": [
+        {
+            "id": 1,
+            "nome": "NP1",
+            "descricao": "Nota da Prova 1"
+        },
+        {
+            "id": 2,
+            "nome": "NP2",
+            "descricao": "Nota da Prova 2"
+        },
+        {
+            "id": 3,
+            "nome": "PIM",
+            "descricao": "Projeto Integrado Multidisciplinar"
+        }
+    ],
+    "chatlogs": [
+        {
+            "user": "pedro@gmail.com",
+            "user_msg": "quero saber minhas notas",
+            "bot_msg": "As notas podem ser consultadas no módulo de Atividades (use relatórios com o professor).",
+            "timestamp": "2025-11-12 16:05:50"
+        }
+    ]
+}

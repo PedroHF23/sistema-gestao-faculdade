@@ -1,0 +1,164 @@
+{
+    "usuarios": [
+        {
+            "id": 1,
+            "nome": "Pedro Henrique",
+            "email": "pe@gmail.com",
+            "password": "Pe123",
+            "user_type": "aluno",
+            "ra": "123456"
+        },
+        {
+            "id": 2,
+            "nome": "Andre",
+            "email": "de@gmail.com",
+            "password": "De123",
+            "user_type": "professor"
+        },
+        {
+            "id": 3,
+            "nome": "Nicolas Ryan",
+            "email": "nicolas@gmail.com",
+            "password": "Ni123",
+            "user_type": "aluno",
+            "ra": "1276512"
+        },
+        {
+            "id": 4,
+            "nome": "Gabriel Zago",
+            "email": "zago@gmail.com",
+            "password": "Zago123",
+            "user_type": "aluno",
+            "ra": "7561657"
+        },
+        {
+            "id": 5,
+            "nome": "Luis Fernando",
+            "email": "luis@gmail.com",
+            "password": "Lu123",
+            "user_type": "aluno",
+            "ra": "9177561"
+        },
+        {
+            "id": 6,
+            "nome": "Danilo Peralta",
+            "email": "danilo@gmail.com",
+            "password": "Dan1",
+            "user_type": "aluno",
+            "ra": "8671761"
+        },
+        {
+            "id": 7,
+            "nome": "Pedro Oliveira",
+            "email": "poliveira@gmail.com",
+            "password": "Pedro123",
+            "user_type": "aluno",
+            "ra": "816761"
+        },
+        {
+            "id": 8,
+            "nome": "Larissa",
+            "email": "larissa@gmail.com",
+            "password": "La123",
+            "user_type": "professor"
+        },
+        {
+            "id": 9,
+            "nome": "Airton",
+            "email": "airton@gmail.com",
+            "password": "Airton123",
+            "user_type": "professor"
+        }
+    ],
+    "turmas": [
+        {
+            "nome": "DS2R40",
+            "alunos_ra": [
+                "123456",
+                "8671761",
+                "7561657"
+            ]
+        },
+        {
+            "nome": "DS1P40",
+            "alunos_ra": [
+                "1276512",
+                "9177561",
+                "816761"
+            ]
+        }
+    ],
+    "atividades": [
+        {
+            "id": 1,
+            "nome": "NP1",
+            "descricao": "PROVA",
+            "peso": 1
+        },
+        {
+            "id": 2,
+            "nome": "NP2",
+            "descricao": "PROVA",
+            "peso": 1
+        },
+        {
+            "id": 3,
+            "nome": "PIM",
+            "descricao": "TRABALHO",
+            "peso": 1
+        }
+    ],
+    "notas": [
+        {
+            "ra": "123456",
+            "atividade_id": 1,
+            "nota": 10.0
+        },
+        {
+            "ra": "123456",
+            "atividade_id": 2,
+            "nota": 8.0
+        },
+        {
+            "ra": "123456",
+            "atividade_id": 3,
+            "nota": 7.0
+        },
+        {
+            "ra": "1276512",
+            "atividade_id": 1,
+            "nota": 8.0
+        },
+        {
+            "ra": "816761",
+            "atividade_id": 1,
+            "nota": 9.0
+        },
+        {
+            "ra": "816761",
+            "atividade_id": 2,
+            "nota": 6.0
+        },
+        {
+            "ra": "816761",
+            "atividade_id": 3,
+            "nota": 5.0
+        },
+        {
+            "ra": "8671761",
+            "atividade_id": 2,
+            "nota": 8.0
+        },
+        {
+            "ra": "8671761",
+            "atividade_id": 3,
+            "nota": 9.0
+        },
+        {
+            "ra": "8671761",
+            "atividade_id": 1,
+            "nota": 9.0
+        }
+    ],
+    "chats": []
+}
